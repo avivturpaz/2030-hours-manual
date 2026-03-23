@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Cancelled — LaunchBlast</title>
+  {% if plausible_domain %}
+  <script defer data-domain="{{ plausible_domain }}" src="https://plausible.io/js/script.js"></script>
+  {% endif %}
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-white min-h-screen flex items-center justify-center px-4">
+  <div class="max-w-md text-center">
+    <div class="text-6xl mb-6">😔</div>
+    <h1 class="text-3xl font-extrabold mb-4">Payment cancelled</h1>
+    <p class="text-gray-400 mb-8">
+      No worries — you haven't been charged. If you have questions or concerns, feel free to reach out.
+    </p>
+    <a href="/" class="bg-indigo-500 hover:bg-indigo-400 transition text-white font-bold py-3 px-8 rounded-xl text-lg">
+      Go back
+    </a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LaunchBlast — Auto-Submit Your Product Everywhere</title>
+  <meta name="description" content="Submit your product to 80+ directories, blogs, and communities automatically — in minutes, not weeks.">
+  <meta property="og:title" content="LaunchBlast — Auto-Submit Your Product Everywhere">
+  <meta property="og:description" content="Submit your product to 80+ directories, blogs, and communities automatically — in minutes, not weeks.">
+  {% if plausible_domain %}
+  <script defer data-domain="{{ plausible_domain }}" src="https://plausible.io/js/script.js"></script>
+  {% endif %}
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-white min-h-screen">
+
+  <!-- Hero -->
+  <section class="flex flex-col items-center justify-center px-4 pt-20 pb-16 text-center">
+    <span class="text-sm font-semibold uppercase tracking-widest text-indigo-400 mb-4">Stop doing it manually</span>
+    <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight max-w-2xl mb-4">
+      Launch your product everywhere — automatically
+    </h1>
+    <p class="text-gray-400 text-lg max-w-xl mb-8">
+      For indie hackers and founders who waste 20–30 hours posting to directories, Reddit, and blogs every launch. LaunchBlast does it all for you — in under 5 minutes.
+    </p>
+
+    <a href="#get-started" class="bg-indigo-500 hover:bg-indigo-400 transition text-white font-bold text-lg py-3 px-8 rounded-xl shadow-lg mb-6">
+      Get started — $49
+    </a>
+
+    <p class="text-gray-500 text-sm">"I got 3x more traffic on launch day compared to my last product." — Alex R., indie hacker</p>
+  </section>
+
+  <!-- How it works -->
+  <section class="bg-gray-900 py-16 px-4">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-2xl font-bold mb-10">How it works</h2>
+      <div class="grid sm:grid-cols-3 gap-8 text-left">
+        <div class="bg-gray-800 rounded-xl p-6">
+          <div class="text-indigo-400 text-3xl font-black mb-3">1</div>
+          <h3 class="font-semibold text-lg mb-2">Enter your product</h3>
+          <p class="text-gray-400 text-sm">Paste your product name, URL, and a short description. Takes 2 minutes.</p>
+        </div>
+        <div class="bg-gray-800 rounded-xl p-6">
+          <div class="text-indigo-400 text-3xl font-black mb-3">2</div>
+          <h3 class="font-semibold text-lg mb-2">We submit everywhere</h3>
+          <p class="text-gray-400 text-sm">LaunchBlast posts to 80+ directories, niche communities, and relevant blogs on your behalf.</p>
+        </div>
+        <div class="bg-gray-800 rounded-xl p-6">
+          <div class="text-indigo-400 text-3xl font-black mb-3">3</div>
+          <h3 class="font-semibold text-lg mb-2">Track your visibility</h3>
+          <p class="text-gray-400 text-sm">Get a full submission report with links to every live listing. Watch the traffic roll in.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Submit Form -->
+  <section class="py-16 px-4" id="get-started">
+    <div class="max-w-md mx-auto bg-gray-900 rounded-2xl p-8 shadow-xl">
+      <h2 class="text-2xl font-bold mb-2 text-center">Submit your product</h2>
+      <p class="text-gray-400 text-sm mb-6 text-center">Fill in your details and we'll handle the rest.</p>
+      <form action="/submit" method="POST" class="space-y-4">
+        <div>
+          <label class="block text-sm text-gray-300 mb-1" for="email">Your email</label>
+          <input type="email" id="email" name="email" required placeholder="you@example.com"
+            class="w-full bg-gray-800 text-white rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        </div>
+        <div>
+          <label class="block text-sm text-gray-300 mb-1" for="product_name">Product name</label>
+          <input type="text" id="product_name" name="product_name" required placeholder="My Awesome App"
+            class="w-full bg-gray-800 text-white rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        </div>
+        <div>
+          <label class="block text-sm text-gray-300 mb-1" for="product_url">Product URL</label>
+          <input type="url" id="product_url" name="product_url" required placeholder="https://myproduct.com"
+            class="w-full bg-gray-800 text-white rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        </div>
+        <button type="submit"
+          class="w-full bg-indigo-500 hover:bg-indigo-400 transition text-white font-bold text-lg py-3 px-8 rounded-xl mt-2">
+          Get started — $49
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="py-16 px-4">
+    <div class="max-w-md mx-auto bg-gray-900 rounded-2xl p-8 text-center shadow-xl">
+      <h2 class="text-2xl font-bold mb-2">One-time payment</h2>
+      <p class="text-gray-400 mb-6">No subscriptions. Pay once per launch.</p>
+      <div class="text-5xl font-extrabold text-indigo-400 mb-2">$49</div>
+      <p class="text-gray-500 text-sm mb-8">per product launch</p>
+      <ul class="text-left text-sm text-gray-300 space-y-2 mb-8">
+        <li>✅ 80+ directory & blog submissions</li>
+        <li>✅ Reddit community posts (relevant subreddits)</li>
+        <li>✅ Media outlet announcements</li>
+        <li>✅ Full submission report with live links</li>
+        <li>✅ Done in under 24 hours</li>
+      </ul>
+      <a href="/pay" class="block w-full bg-indigo-500 hover:bg-indigo-400 transition text-white font-bold text-lg py-3 px-8 rounded-xl">
+        Get started — $49
+      </a>
+      <p class="text-gray-600 text-xs mt-4">Secure checkout via Polar</p>
+    </div>
+  </section>
+
+  <footer class="text-center text-gray-700 text-xs pb-8">
+    &copy; 2026 LaunchBlast. All rights reserved.
+  </footer>
+
+</body>
+</html>
