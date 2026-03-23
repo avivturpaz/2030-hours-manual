@@ -51,14 +51,14 @@ def submit():
     product_name = request.form.get('product_name', '').strip()
     product_url = request.form.get('product_url', '').strip()
     if not (email and product_name and product_url):
-        return redirect('/#get-started')
+        return {'success': False, 'error': 'Missing required fields'}, 400
     db = get_db()
     db.execute(
         'INSERT INTO submissions (email, product_name, product_url) VALUES (?, ?, ?)',
         (email, product_name, product_url)
     )
     db.commit()
-    return redirect('/pay')
+    return {'success': True}, 200
 
 
 @app.route('/pay')
